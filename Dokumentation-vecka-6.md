@@ -1,0 +1,1 @@
+Under denna veckan började jag med min applikation. Började med de formuläret som man ska kunna lägga in annonser med. Kom inte riktigt lika långt med min kod som jag hade velat, fastnade länge på hur man skulle göra om man ville lägga till bilder. Under nästa vecka ska jag fortsätta med formuläret och bygga vidare på applikationen. 
