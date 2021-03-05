@@ -1,0 +1,1 @@
+Under denna veckan har jag arbetat med formuläret som ska användas för att lägga in annonser på hemsidan. Gick lite segt idag men hoppas på att de ska gå lite bättre nästa vecka när jag ska fortsätta att arbeta med att man ska kunna lägga in annonser. 
