@@ -1,0 +1,1 @@
+Idag har jag arbetat med sidan där man ska se alla annonser. Tanken med den sidan är att man ska kunna se den oavsett om man är inloggad eller ej, men att man bara ska kunna lägga till annonser om man är inloggad. Nästa vecka ska jag fortsätta att arbeta med den. 
