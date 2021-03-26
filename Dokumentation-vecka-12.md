@@ -1,0 +1,1 @@
+Idag har jag fortsatt med den sidan där man ska se de olika annonserna. Har haft en del problem med hur jag ska göra för att alla ska visas oavsett vem som är inloggad på hemsidan. Ska fortsätta fundera på detta under helgen och jobba lite med de nästa vecka.
